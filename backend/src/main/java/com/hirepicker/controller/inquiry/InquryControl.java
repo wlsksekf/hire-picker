@@ -44,7 +44,7 @@ public class InquryControl {
 
         Inquiries saveInquiry = inquiryService.save(body, user_idx);
 
-        System.out.println(saveInquiry.getInquiryIdx()+"번 문의 DB 저장 완료다 씨봉");
+        System.out.println(saveInquiry.getInquiryIdx()+"번 문의 DB 저장 완료");
 
 
         if(saveInquiry.getPUserIdx().equals(user_idx)){
